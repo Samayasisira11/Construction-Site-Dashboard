@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup</title>
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<style>
+  body {
+      background-image: url('https://t3.ftcdn.net/jpg/03/32/12/90/360_F_332129046_s1reDlnvLHfnE167KF1Cpg2EwkQ5pikX.jpg');
+      background-size: cover;
+      background-position: center;
+  }
+  .container {
+      opacity: 100%;
+  }
+  .card-body {
+      background-image: url('https://t3.ftcdn.net/jpg/03/32/12/90/360_F_332129046_s1reDlnvLHfnE167KF1Cpg2EwkQ5pikX.jpg');
+      background-size: cover;
+      background-position: center;
+      width: 400px;
+      height: 530px;
+  }
+</style>
+<body>
+  <div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card shadow-lg" style="width: 25rem;">
+      <div class="card-body">
+        <h3 class="card-title text-center mb-4">Signup</h3>
+        <form method="POST" action="{{ url_for('signup') }}">
+          <div class="form-group mb-3">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" class="form-control" placeholder="Enter your username" required>
+          </div>
+          <div class="form-group mb-3">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group mb-3">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" class="form-control" placeholder="Create a password" required autocomplete="off">
+          </div>
+          <div class="form-group mb-3">
+            <label for="confirm_password">Confirm Password</label>
+            <input type="password" id="confirm_password" name="confirm_password" class="form-control" placeholder="Confirm your password" required autocomplete="off">
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Signup</button>
+        </form>        
+        
+            <p class="text-danger"></p>
+        
+        <div class="text-center mt-4">
+          <p>Already have an account? <a href="/login" class="text-decoration-none">Login</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
+
